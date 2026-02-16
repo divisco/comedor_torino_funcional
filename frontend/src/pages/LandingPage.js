@@ -218,11 +218,16 @@ const LandingPage = () => {
             </div>
 
             <div className="relative">
-              <img 
-                src="https://images.unsplash.com/photo-1730082311706-b6525f2febfd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2OTV8MHwxfHNlYXJjaHwzfHxhcmdlbnRpbmlhbiUyMGFzYWRvJTIwZ3JpbGwlMjBtZWF0fGVufDB8fHx8MTc3MTI3NjQwMXww&ixlib=rb-4.1.0&q=85"
-                alt="Chef preparando asado"
-                className="w-full h-80 sm:h-96 object-cover rounded-sm"
+              <iframe
+                width="100%"
+                height="400"
+                style={{ border: 0, borderRadius: '2px' }}
                 loading="lazy"
+                allowFullScreen
+                referrerPolicy="no-referrer-when-downgrade"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3386.8!2d-63.248!3d-32.409!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sLa%20Rioja%201266%2C%20Villa%20Mar%C3%ADa%2C%20C%C3%B3rdoba!5e0!3m2!1ses!2sar!4v1"
+                title="Ubicación Comedor Torino"
+                className="w-full rounded-sm shadow-md"
               />
               <div className="absolute -bottom-4 -left-4 bg-[#D35400] text-white p-4 rounded-sm">
                 <p className="font-accent text-sm">Desde</p>
