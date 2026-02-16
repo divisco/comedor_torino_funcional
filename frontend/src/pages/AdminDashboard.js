@@ -335,29 +335,29 @@ const AdminDashboard = () => {
               </div>
 
               {/* Desktop Table View */}
-              <div className="hidden sm:block overflow-x-auto" data-testid="desktop-menu-table">
-                <table className="admin-table">
-                  <thead>
+              <div className="hidden sm:block overflow-x-auto bg-white border border-stone-200 rounded-sm" data-testid="desktop-menu-table">
+                <table className="w-full">
+                  <thead className="bg-[#F9F9F7] border-b border-stone-200">
                     <tr>
-                      <th className="font-body">Imagen</th>
-                      <th className="font-body">Nombre</th>
-                      <th className="font-body">Categoría</th>
-                      <th className="font-body">Precio</th>
-                      <th className="font-body">Disponible</th>
-                      <th className="font-body text-right">Acciones</th>
+                      <th className="font-body text-left p-4">Imagen</th>
+                      <th className="font-body text-left p-4">Nombre</th>
+                      <th className="font-body text-left p-4">Categoría</th>
+                      <th className="font-body text-left p-4">Precio</th>
+                      <th className="font-body text-left p-4">Disponible</th>
+                      <th className="font-body text-right p-4">Acciones</th>
                     </tr>
                   </thead>
                   <tbody>
                     {menuItems.map(item => (
-                      <tr key={item.id} data-testid={`admin-row-${item.id}`}>
-                        <td>
+                      <tr key={item.id} className="border-b border-stone-100 last:border-b-0" data-testid={`admin-row-${item.id}`}>
+                        <td className="p-4">
                           <img 
                             src={item.image_url} 
                             alt={item.name}
                             className="w-16 h-16 object-cover rounded-sm"
                           />
                         </td>
-                        <td>
+                        <td className="p-4">
                           <div>
                             <p className="font-heading font-bold text-[#1A1A1A]">{item.name}</p>
                             <p className="font-body text-sm text-[#71717a] truncate max-w-xs">
@@ -365,24 +365,24 @@ const AdminDashboard = () => {
                             </p>
                           </div>
                         </td>
-                        <td>
+                        <td className="p-4">
                           <span className="font-body text-[#4A4A4A] capitalize">
                             {item.category.replace('_', ' ')}
                           </span>
                         </td>
-                        <td>
+                        <td className="p-4">
                           <span className="font-accent text-[#D35400] font-bold">
                             ${item.price.toLocaleString('es-AR')}
                           </span>
                         </td>
-                        <td>
+                        <td className="p-4">
                           <Switch 
                             checked={item.available}
                             onCheckedChange={() => toggleAvailability(item)}
                             data-testid={`toggle-available-${item.id}`}
                           />
                         </td>
-                        <td>
+                        <td className="p-4">
                           <div className="flex justify-end gap-2">
                             <Button
                               variant="outline"

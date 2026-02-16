@@ -34,9 +34,14 @@ const AdminLogin = () => {
         password
       });
       
-      login(response.data.access_token, response.data.user);
+      const { access_token, user: userData } = response.data;
+      login(access_token, userData);
       toast.success('Inicio de sesión exitoso');
-      navigate('/admin/dashboard');
+      
+      // Use window.location for more reliable navigation
+      setTimeout(() => {
+        navigate('/admin/dashboard', { replace: true });
+      }, 100);
     } catch (error) {
       console.error('Login error:', error);
       toast.error(error.response?.data?.detail || 'Error al iniciar sesión');
