@@ -1,0 +1,129 @@
+{
+  "project_name": "Comedor Torino",
+  "design_philosophy": {
+    "persona": "E1",
+    "core_concept": "Modern Bodegón - 60 Years of History meets Digital Convenience",
+    "vibe": "Warm, Trustworthy, Appetizing, Accessible, Nostalgic but Clean",
+    "anti_patterns": [
+      "Generic 'UberEats' style grids",
+      "Corporate Memphis illustrations",
+      "Pure black (#000000) backgrounds",
+      "Gradients on text",
+      "Rounded 'Pill' buttons (Use sharp or slightly rounded 2px)"
+    ]
+  },
+  "typography": {
+    "headings": {
+      "font_family": "Playfair Display, serif",
+      "weights": ["600", "700", "900"],
+      "usage": "All section titles, hero text, dish names",
+      "letter_spacing": "tracking-tight"
+    },
+    "body": {
+      "font_family": "Lato, sans-serif",
+      "weights": ["400", "700"],
+      "usage": "Descriptions, prices, UI elements, admin dashboard",
+      "letter_spacing": "tracking-normal"
+    },
+    "accent": {
+      "font_family": "Courier Prime, monospace",
+      "usage": "Price tags, dates, 'Since 1960' badges"
+    }
+  },
+  "colors": {
+    "mode": "light",
+    "palette": {
+      "background": {
+        "primary": "#FFFFFF",
+        "secondary": "#F9F9F7",
+        "tertiary": "#F2F0E9"
+      },
+      "text": {
+        "primary": "#1A1A1A",
+        "secondary": "#4A4A4A",
+        "muted": "#71717a"
+      },
+      "brand": {
+        "primary": "#D35400",
+        "hover": "#A04000",
+        "secondary": "#556B2F"
+      },
+      "status": {
+        "success": "#166534",
+        "error": "#991b1b",
+        "warning": "#854d0e"
+      }
+    },
+    "rules": "Use Rust Orange (#D35400) sparingly for CTAs and Prices. Backgrounds should be warm whites/beiges, not sterile blue-whites."
+  },
+  "layout": {
+    "grid_system": {
+      "marketing": "Asymmetric 'Bento' grid for the 'Our Story' section. Mix text blocks with close-up food shots.",
+      "menu": "Responsive Grid (1 col mobile, 2 col tablet, 3 col desktop). Cards should look like 'Paper' on a table.",
+      "admin": "High-density grid for data, but large touch targets for actions (Mobile-first admin)."
+    },
+    "spacing": "Generous padding (p-8 to p-12) on marketing sections. Tight (p-4) on mobile menu items.",
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
+  },
+  "components": {
+    "buttons": {
+      "style": "Rectangular with slight radius (rounded-sm or rounded-md). Solid Rust Orange background for primary.",
+      "hover": "Darken background, no scale effect.",
+      "text": "Uppercase, tracking-widest for primary CTAs."
+    },
+    "cards": {
+      "style": "Flat white background, subtle border (border-stone-200), shadow-sm. No massive elevations.",
+      "interaction": "Scale 1.01 on hover, shadow-md."
+    },
+    "navigation": {
+      "style": "Sticky header, glassmorphism (backdrop-blur-md, bg-white/80).",
+      "mobile": "Hamburger menu with full-screen overlay."
+    },
+    "inputs": {
+      "style": "Underlined style or minimal border. Focus ring color: Rust Orange."
+    }
+  },
+  "images": {
+    "hero_background": {
+      "url": "https://images.unsplash.com/photo-1627947063935-55577ec3c2e1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2OTV8MHwxfHNlYXJjaHwxfHxhcmdlbnRpbmlhbiUyMGFzYWRvJTIwZ3JpbGwlMjBtZWF0fGVufDB8fHx8MTc3MTI3NjQwMXww&ixlib=rb-4.1.0&q=85",
+      "alt": "Fuego y Parrilla - The heart of the kitchen",
+      "usage": "Hero section background with dark overlay"
+    },
+    "dishes": [
+      {
+        "name": "Rabas",
+        "url": "https://images.unsplash.com/photo-1647511575332-ee27d2a53182?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjh8MHwxfHNlYXJjaHwxfHxmcmllZCUyMGNhbGFtYXJpJTIwbGVtb24lMjBydXN0aWMlMjBwbGF0ZXxlbnwwfHx8fDE3NzEyNzYzOTN8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "Rabas con limón"
+      },
+      {
+        "name": "Costeleta",
+        "url": "https://images.unsplash.com/photo-1720701247839-9b8433398385?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA4Mzl8MHwxfHNlYXJjaHwxfHxncmlsbGVkJTIwc3RlYWslMjBmcmllcyUyMHJ1c3RpYyUyMHBsYXRlfGVufDB8fHx8MTc3MTI3NjM5OHww&ixlib=rb-4.1.0&q=85",
+        "alt": "Costeleta completa con papas"
+      }
+    ],
+    "atmosphere": [
+      {
+        "url": "https://images.unsplash.com/photo-1730082311706-b6525f2febfd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2OTV8MHwxfHNlYXJjaHwzfHxhcmdlbnRpbmlhbiUyMGFzYWRvJTIwZ3JpbGwlMjBtZWF0fGVufDB8fHx8MTc3MTI3NjQwMXww&ixlib=rb-4.1.0&q=85",
+        "alt": "Chef grilling"
+      }
+    ]
+  },
+  "universal_guidelines": {
+    "general": [
+      "Do not use generic centered layouts.",
+      "Create depth through layered design elements.",
+      "Use glass-morphism effects with backdrop filters.",
+      "NO 'transition: all'. Animate specific properties.",
+      "NO 'text-align: center' on the main App container.",
+      "Use 'sonner' for toasts.",
+      "Use 'lucide-react' for icons."
+    ],
+    "accessibility": [
+      "Ensure contrast ratio of 4.5:1 for normal text.",
+      "Interactive elements must have data-testid attributes.",
+      "Respect prefers-reduced-motion."
+    ],
+    "testing": "All interactive elements MUST include data-testid attribute (kebab-case)."
+  },
+  "instructions_to_main_agent": "You are building a site that smells like roasted meat and wood fire. It should feel warm, inviting, and established. Do not make it look like a SaaS. Use the provided images. Implement the Admin Dashboard with mobile-usability as the #1 priority (large buttons, clear inputs)."
+}
