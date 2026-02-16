@@ -77,7 +77,8 @@
     },
     "navigation": {
       "style": "Sticky header, glassmorphism (backdrop-blur-md, bg-white/80).",
-      "mobile": "Hamburger menu with full-screen overlay."
+      "mobile": "Hamburger menu with full-screen overlay.",
+      "critical_elements": "Phone number MUST be prominently displayed in the header (e.g., bold, rust orange icon)."
     },
     "inputs": {
       "style": "Underlined style or minimal border. Focus ring color: Rust Orange."
@@ -125,5 +126,5 @@
     ],
     "testing": "All interactive elements MUST include data-testid attribute (kebab-case)."
   },
-  "instructions_to_main_agent": "You are building a site that smells like roasted meat and wood fire. It should feel warm, inviting, and established. Do not make it look like a SaaS. Use the provided images. Implement the Admin Dashboard with mobile-usability as the #1 priority (large buttons, clear inputs)."
+  "instructions_to_main_agent": "You are building a site that smells like roasted meat and wood fire. It should feel warm, inviting, and established. Do not make it look like a SaaS. Use the provided images. Implement the Admin Dashboard with mobile-usability as the #1 priority (large buttons, clear inputs). Ensure the phone number is visible in the header."
 }
